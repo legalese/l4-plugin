@@ -8,11 +8,11 @@
 # Installs to ~/.local/lib/l4-<tag>/ and links ~/.local/bin/{l4,jl4-lsp}.
 set -euo pipefail
 
-TAG="unstable-20261203-d4aac57"
+TAG="unstable-20261204-8989851"
 REPO="legalese/prereleases"
-SHA_darwin_arm64="0f535a7da118bab0b4776342372f6e3cd0e192c60acac0c581b83cb32b5aea79"
-SHA_linux_x64="89b2141850fd4b09bd92bf800d7376683c4ab4a8ab11a34ad9b93926bbad1948"
-SHA_win32_x64="55b46aa682cda72ab393b672d7e21f88f1d75a3dcaa9a8e4ea4877a4387f9e4d"
+SHA_darwin_arm64="24654326f3fac8476c86c429d5e1517a516929e7dd1575bc7a7eb5cf01ed7cca"
+SHA_linux_x64="82fe40e7f8ff8baa7e20e8fa81fd4a4a2ac9ba878dde4221214bf07067f55e3b"
+SHA_win32_x64="0e9b9495bd6d88e13566acb25de1d03e4c2776d005e58d32a36ed0709494a16c"
 
 os="$(uname -s)"; arch="$(uname -m)"
 case "$os/$arch" in
